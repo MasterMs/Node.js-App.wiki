@@ -3,6 +3,7 @@
 
 The languages being used as of now are
 ## Javascript(node.js)
-- SQL(MySQL)
-- HTML
-- CSS
+
+## SQL(MySQL)
+## HTML
+## CSS
